@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn more: Tech Ops Training Lab</title>
+<style>
+:root{--bg:#eef1f5;--panel:#fff;--ink:#1b2430;--muted:#5b6675;--line:#d5dbe3;--title:#1F3264}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header{background:var(--panel);border-bottom:1px solid var(--line)}
+.brandrow{max-width:960px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:18px}
+.brandrow img{display:block;height:46px;width:auto}
+.homelink{display:block;border-radius:6px}
+.homelink:focus-visible{outline:3px solid #7aa7e6;outline-offset:3px}
+.brandrow h1{margin:0;padding-left:18px;border-left:1px solid var(--line);font-size:1.7rem;line-height:1.1;color:var(--title)}
+main{max-width:960px;margin:0 auto;padding:28px 20px 48px}
+h2{color:var(--title);margin:0 0 10px;font-size:1.5rem}
+.lede{margin:0 0 20px;color:var(--muted)}
+.video{background:#000;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+video{display:block;width:100%;height:auto}
+.vnote{margin:10px 0 0;font-size:.9rem;color:var(--muted)}
+.panel{background:var(--panel);border:1px solid var(--line);border-top:5px solid var(--title);border-radius:12px;padding:20px 24px;margin-top:26px}
+.panel h3{margin:18px 0 6px;color:var(--title);font-size:1.1rem}
+.panel h3:first-of-type{margin-top:4px}
+.panel p,.panel ul{margin:0 0 10px}
+.panel li{margin:0 0 4px}
+.transcript{padding:0}
+.transcript summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px 24px;border-radius:7px}
+.transcript summary::-webkit-details-marker{display:none}
+.transcript summary::before{content:"";width:9px;height:9px;border-right:2.5px solid var(--title);border-bottom:2.5px solid var(--title);transform:rotate(-45deg);transition:transform .15s}
+.transcript[open] summary::before{transform:rotate(45deg)}
+.transcript summary h2{margin:0;font-size:1.25rem}
+.transcript summary:hover h2{text-decoration:underline}
+.transcript summary:focus-visible{outline:3px solid #7aa7e6;outline-offset:2px}
+.transcript[open]{padding-bottom:12px}
+.transcript>*:not(summary){margin-left:24px;margin-right:24px}
+.transcript>h3:first-of-type{margin-top:4px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:9px;background:var(--title);color:#fff;font-weight:700;text-decoration:none}
+.btn.alt{background:var(--panel);color:var(--title);border:2px solid var(--title)}
+.btn:hover,.btn:focus-visible{background:#2a437f;color:#fff}
+.btn:focus-visible{outline:3px solid #7aa7e6;outline-offset:2px}
+</style>
+</head>
+<body>
+<header><div class="brandrow">
+  <a class="homelink" href="../index.html"><img src="../glideslope/faa-logo.png" alt="FAA logo: Tech Ops Training Lab home" height="46"></a>
+  <h1>Tech Ops Training Lab</h1>
+</div></header>
+<main>
+  <h2>Learn more</h2>
+  <p class="lede">A short look at how hands-on simulations, and the tools behind them, can change the way Tech Ops technical training is built and taught.</p>
+
+  <div class="video">
+    <video controls preload="metadata" playsinline poster="poster.jpg" aria-describedby="vnote">
+      <source src="tech-ops-training.mp4?v=3" type="video/mp4">
+      <track kind="captions" src="captions.vtt?v=2" srclang="en" label="English">
+      Your browser cannot play this video. The transcript below (select Transcript to open it) has the same content.
+    </video>
+  </div>
+  <p class="vnote" id="vnote">About 2 minutes, with narration and music. Captions are available with the CC button, and a full transcript is below.</p>
+
+  <details class="panel transcript">
+    <summary><h2>Transcript</h2></summary>
+
+    <h3>A new way to teach ground based NAVAIDs</h3>
+    <p>Tech Ops technical training. A new way to teach ground-based NAVAIDs.</p>
+    <p>For years, we've taught NAVAID theory from static slides. Students read about DDM and sideband phasing, then try to picture what the signal is doing. What if they could change the signal, and watch what happens?</p>
+
+    <h3>The simulations</h3>
+    <p>This is the localizer simulation. Move off course, and the DDM, the CDI and the phasors respond in real time. Students see cause and effect, not just a picture of it. On the glide slope, fly above and below the path and watch the pattern, the DDM and the CDI change. The EVSG1000 trainer lets technicians practice on a working model of the test set before using the real one.</p>
+    <p>On screen:</p>
+    <ul>
+      <li><strong>Localizer:</strong> move off course and watch the DDM, the CDI and the phasors respond.</li>
+      <li><strong>Glide slope:</strong> fly above and below the path and watch the pattern, DDM and CDI change.</li>
+      <li><strong>EVSG1000:</strong> practice on a working model of the test set before using the real one.</li>
+    </ul>
+    <p>Every simulation comes with step-by-step guided lessons, packaged as SCORM for the LMS, and built with accessibility in mind.</p>
+
+    <h3>Behind the scenes</h3>
+    <p>Behind the scenes, course paperwork that usually takes months can now be drafted in days. On the design side: analysis reports, objectives, test blueprints, lesson plans and 508 checks. On the requirements side: checks against the orders, Corporate Work Plan phases, OJT manuals and performance exams.</p>
+    <p>On screen, instructional design drafts:</p>
+    <ul>
+      <li>Analysis reports and course design guides</li>
+      <li>Objectives and test blueprints</li>
+      <li>Lesson plans and storyboards</li>
+      <li>Section 508 accessibility checks</li>
+    </ul>
+    <p>On screen, training requirements drafts:</p>
+    <ul>
+      <li>Checks against JO 3000.22C and 3000.57B</li>
+      <li>Corporate Work Plan project phases</li>
+      <li>OJT manuals and performance exams</li>
+      <li>Monthly reports and memos</li>
+    </ul>
+
+    <h3>AI-assisted, people-led</h3>
+    <p>The experts stay in charge. Instructional designers, requirements leads and subject matter experts review and approve every product. The tools take the first draft, so people can focus on judgment.</p>
+
+    <h3>See it for yourself</h3>
+    <p>Try the simulations at gbns-sims.github.io.</p>
+  </details>
+
+  <div class="actions">
+    <a class="btn" href="../index.html">Try the simulations</a>
+  </div>
+</main>
+</body>
+</html>
