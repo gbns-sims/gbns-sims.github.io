@@ -27,6 +27,8 @@ PAGES = {
     "glideslope/index.html": ["style.css", "app.js", "lessons.js", "fit.js", "scorm.js"],
     "evsg1000/index.html": ["style.css", "app.js", "lessons.js", "fit.js", "scorm.js", "README.md"],
     "evsg1000/jobaid.html": [],
+    "ilscalc/index.html": ["style.css", "calcs.js", "app.js", "scorm.js"],
+    "ilscalc/formulas.html": ["calcs.js"],
 }
 norm = lambda s: re.sub(r"[^A-Z0-9]", "", s.upper())
 b = lambda x: base64.b64encode(x).decode()
