@@ -23,8 +23,8 @@ ITER = 600_000
 # page (repo path) -> extra files bundled with it (same folder)
 PAGES = {
     "index.html": [],
-    "localizer/index.html": ["style.css", "app.js", "lessons.js", "fit.js", "scorm.js"],
-    "glideslope/index.html": ["style.css", "app.js", "lessons.js", "fit.js", "scorm.js"],
+    "localizer/index.html": ["style.css", "app.js", "zonebox.js", "lessons.js", "fit.js", "scorm.js"],
+    "glideslope/index.html": ["style.css", "app.js", "zonebox.js", "lessons.js", "fit.js", "scorm.js"],
     "evsg1000/index.html": ["style.css", "app.js", "lessons.js", "fit.js", "scorm.js", "README.md"],
     "evsg1000/jobaid.html": [],
     "ilscalc/index.html": ["style.css", "calcs.js", "app.js", "scorm.js"],
