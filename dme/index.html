@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DME Refresher Workshop</title>
+<style>
+:root{--bg:#eef1f5;--panel:#fff;--ink:#1b2430;--muted:#5b6675;--line:#d5dbe3;--title:#1F3264}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+header{background:var(--panel);border-bottom:1px solid var(--line)}
+.brandrow{max-width:960px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:18px}
+.brandrow img{display:block;height:46px;width:auto}
+.brandrow h1{margin:0;padding-left:18px;border-left:1px solid var(--line);font-size:1.7rem;line-height:1.1;color:var(--title)}
+main{max-width:960px;margin:0 auto;padding:28px 20px 40px}
+.gate{max-width:520px;margin:40px auto;background:var(--panel);border:1px solid var(--line);border-top:5px solid var(--title);border-radius:12px;padding:24px 26px}
+.gate h2{margin:0 0 8px;color:var(--title);font-size:1.3rem}
+.gate p{margin:0 0 16px}
+.gate form{display:flex;flex-wrap:wrap;gap:10px}
+.gate label{flex-basis:100%;font-weight:600}
+.gate input{font:16px system-ui,sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:9px;flex:1 1 220px}
+.gate button{font:700 15px system-ui,sans-serif;min-height:44px;padding:0 20px;border:0;border-radius:9px;background:var(--title);color:#fff;cursor:pointer}
+.gate button:hover{background:#2a437f}
+.gate input:focus-visible,.gate button:focus-visible{outline:3px solid #7aa7e6;outline-offset:2px}
+#gmsg{min-height:1.5em;margin:12px 0 0;color:#a4262c;font-weight:600}
+</style>
+</head>
+<body>
+<header><div class="brandrow">
+  <img src="../glideslope/faa-logo.png" alt="FAA logo" height="46">
+  <h1>Tech Ops Training Lab</h1>
+</div></header>
+<main>
+  <section class="gate" id="gate" aria-labelledby="gh" hidden>
+    <h2 id="gh">Access required</h2>
+    <p>This site is for invited viewers. Contact <strong>Gary Sharp</strong> for the access code.</p>
+    <form id="gf" autocomplete="off">
+      <label for="gcode">Access code</label>
+      <input id="gcode" type="text" spellcheck="false" autocapitalize="none" required>
+      <button type="submit">Enter</button>
+    </form>
+    <p id="gmsg" role="alert"></p>
+  </section>
+  <noscript><p>JavaScript is needed to open this site.</p></noscript>
+</main>
+<script src="../lock.js" data-root="../" data-bundle="index.enc"></script>
+</body>
+</html>
