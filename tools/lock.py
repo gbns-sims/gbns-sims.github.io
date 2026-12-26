@@ -31,6 +31,7 @@ PAGES = {
     "evsg1000/jobaid.html": [],
     "ilscalc/index.html": ["style.css", "calcs.js", "app.js", "scorm.js"],
     "ilscalc/formulas.html": ["calcs.js"],
+    "roles/index.html": ["styles.css", "fit.js", "scorm.js", "orders.js", "course.js", "art.js", "app.js"],
     "fly-the-ils/index.html": ["fonts.css", "style.css", "flight.js", "look32.js", "app.js", "README.md"],
 }
 norm = lambda s: re.sub(r"[^A-Z0-9]", "", s.upper())
