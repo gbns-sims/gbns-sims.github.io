@@ -33,6 +33,7 @@ PAGES = {
     "ilscalc/formulas.html": ["calcs.js"],
     "roles/index.html": ["styles.css", "fit.js", "scorm.js", "orders.js", "course.js", "art.js", "app.js"],
     "fly-the-ils/index.html": ["fonts.css", "style.css", "flight.js", "look32.js", "app.js", "README.md"],
+    "mathrefresher/index.html": ["style.css", "math.js", "fit.js", "app.js", "zonebox.js", "scorm.js", "lessons.js"],
 }
 norm = lambda s: re.sub(r"[^A-Z0-9]", "", s.upper())
 b = lambda x: base64.b64encode(x).decode()
